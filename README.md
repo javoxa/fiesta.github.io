@@ -4,7 +4,7 @@ Blog del Grupo de Física Estadística Aplicada, Departamento de Física, Facult
 
 ## Publicar en GitHub Pages
 
-Para los commits preparados en esta Mac, usar [docs/publicar-desde-mac.md](docs/publicar-desde-mac.md). El primer informe corresponde al trabajo demostrativo del docente con Arduino; tiene el número editorial EFC-2026-001 y aún no tiene DOI de Zenodo.
+Para los commits preparados en esta Mac, usar [docs/publicar-desde-mac.md](docs/publicar-desde-mac.md). El primer informe corresponde al trabajo demostrativo del docente con Arduino; tiene el número editorial EFC-2026-001 y está publicado en Zenodo con DOI **10.5281/zenodo.24706061**.
 
 1. Subir estos archivos a la rama `main` de `javoxa/fiesta.github.io`.
 2. En **Settings → Pages → Build and deployment**, elegir **Deploy from a branch**, rama **main**, carpeta **/ (root)** y guardar.

@@ -5,6 +5,7 @@ layout: default
   <a class="eyebrow" href="{{ '/estudios-de-fisica-computacional/' | relative_url }}">{{ site.publication_title | escape }} · {{ page.ciclo | escape }}</a>
   <h1>{{ page.title | escape }}</h1>
   <p class="standfirst">{{ page.autores | join: ', ' | escape }}</p>
+  {% if page.orcid %}<p class="meta">ORCID: <a href="https://orcid.org/{{ page.orcid | escape }}">{{ page.orcid | escape }}</a></p>{% endif %}
   <p class="meta">{% if page.numero %}{{ page.numero | escape }} · {% endif %}Informe técnico · Laboratorio II · {{ page.date | date: '%d/%m/%Y' }}</p>
   {% if page.modalidad %}<p class="meta">{{ page.modalidad | escape }}</p>{% endif %}
   <p class="publication-context">{{ site.publication_subtitle | escape }}</p>

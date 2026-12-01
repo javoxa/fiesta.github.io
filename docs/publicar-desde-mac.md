@@ -37,6 +37,6 @@ Para conectar el dominio confirmado `fisicaestadistica.com.ar`, seguir [dominio.
 
 ## Zenodo
 
-Crear la cuenta y vincular GitHub no publica el informe ni genera por sí solo su DOI. Para este primer informe se preparó un depósito manual con el PDF y el ZIP, como se explica en la guía local de prepublicación. Reservar el DOI en un borrador y comunicarlo para incorporarlo al documento antes de publicar.
+El primer informe ya está publicado: https://zenodo.org/records/24706061 , DOI https://doi.org/10.5281/zenodo.24706061 . Incluye PDF, materiales reproducibles, autoría con ORCID y licencias CC BY 4.0/MIT. Para los próximos informes, reservar el DOI en un borrador e incorporarlo al PDF antes de publicar.
 
 El informe tiene el número editorial EFC-2026-001, que es independiente del DOI de Zenodo.
