@@ -1,0 +1,6 @@
+---
+title: Novedades
+permalink: /novedades/
+section: novedades
+---
+<section class="wrap section"><p class="eyebrow">El blog del grupo</p><h1>Novedades</h1><p class="standfirst">Actualizaciones de investigación, proyectos de extensión y noticias de Estudios de Física Computacional.</p><div class="entry-list">{% for post in site.posts %}<article><p class="meta">{{ post.date | date: '%d/%m/%Y' }} · {{ post.category | default: 'Novedades' | escape }}</p><h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2><p>{{ post.description | escape }}</p></article>{% endfor %}</div></section>

@@ -1,0 +1,34 @@
+title: El blog del Grupo de Física Estadística Aplicada
+description: Investigación, extensión y Estudios de Física Computacional. Departamento de Física, Facultad de Ciencias Exactas, Universidad Nacional de Salta.
+group_name: Grupo de Física Estadística Aplicada
+institution: Departamento de Física · Facultad de Ciencias Exactas · Universidad Nacional de Salta
+publication_title: Estudios de Física Computacional
+publication_subtitle: Trabajos en modelización y métodos numéricos aplicados a la física.
+lang: es-AR
+timezone: America/Argentina/Salta
+url: https://javoxa.github.io
+baseurl: /fiesta.github.io
+permalink: /novedades/:year/:month/:day/:title/
+markdown: kramdown
+kramdown:
+  input: GFM
+collections:
+  trabajos:
+    output: true
+    permalink: /estudios-de-fisica-computacional/trabajos/:name/
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+  - scope:
+      path: ""
+      type: trabajos
+    values:
+      layout: trabajo
+exclude: [README.md, Gemfile, Gemfile.lock, vendor, plantillas, docs, scripts]

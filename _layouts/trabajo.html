@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<article class="article wrap">
+  <a class="eyebrow" href="{{ '/estudios-de-fisica-computacional/' | relative_url }}">{{ site.publication_title | escape }} · {{ page.ciclo | escape }}</a>
+  <h1>{{ page.title | escape }}</h1>
+  <p class="standfirst">{{ page.autores | join: ', ' | escape }}</p>
+  <p class="meta">{% if page.numero %}{{ page.numero | escape }} · {% endif %}Informe técnico · Laboratorio II · {{ page.date | date: '%d/%m/%Y' }}</p>
+  {% if page.modalidad %}<p class="meta">{{ page.modalidad | escape }}</p>{% endif %}
+  <p class="publication-context">{{ site.publication_subtitle | escape }}</p>
+  <p class="publication-affiliation">Departamento de Física · Facultad de Ciencias Exactas<br>Universidad Nacional de Salta</p>
+  <div class="report-links">{% if page.pdf and page.pdf != '' %}<a class="button" href="{{ page.pdf | relative_url }}">Descargar informe PDF</a>{% endif %}{% if page.doi and page.doi != '' %}<a href="https://doi.org/{{ page.doi | escape }}">Consultar en Zenodo</a>{% endif %}{% if page.repositorio and page.repositorio != '' %}<a href="{{ page.repositorio | escape }}">Código y materiales</a>{% endif %}{% if page.datos and page.datos != '' %}<a href="{{ page.datos | escape }}">Datos</a>{% endif %}</div>
+  {% if page.materiales and page.materiales != '' %}<p><a href="{{ page.materiales | relative_url }}">Descargar materiales reproducibles (ZIP)</a></p>{% endif %}
+  {% if page.resumen %}<section class="prose"><h2>Resumen</h2><p>{{ page.resumen | escape }}</p></section>{% endif %}
+  <div class="prose">{{ content }}</div>
+  <aside class="citation"><h2>Cómo citar este trabajo</h2>{% if page.cita and page.cita != '' %}<p>{{ page.cita | escape }}</p>{% else %}<p>{{ page.autores | join: '; ' | escape }} ({{ page.date | date: '%Y' }}). <em>{{ page.title | escape }}</em>. Informe técnico{% if page.numero %} {{ page.numero | escape }}{% endif %}. {{ site.publication_title | escape }}, Laboratorio II. Departamento de Física, Facultad de Ciencias Exactas, Universidad Nacional de Salta. {% if page.doi and page.doi != '' %}<a href="https://doi.org/{{ page.doi | escape }}">https://doi.org/{{ page.doi | escape }}</a>{% else %}<a href="{{ page.url | absolute_url }}">{{ page.url | absolute_url }}</a>{% endif %}</p>{% endif %}</aside>
+  <p class="meta">{% if page.licencia and page.licencia != '' %}Licencia: {{ page.licencia | escape }}.{% else %}Las condiciones de uso se indican en el informe o en su registro de publicación.{% endif %}</p>
+  <a class="text-link" href="{{ '/estudios-de-fisica-computacional/' | append: page.ciclo | append: '/' | relative_url }}">Ver la edición {{ page.ciclo | escape }}</a>
+</article>

@@ -1,0 +1,18 @@
+{% assign trabajos = site.trabajos | where: 'ciclo', include.ciclo | sort: 'title' %}
+{% if trabajos.size > 0 %}
+<h2>Informes publicados</h2>
+<div class="entry-list">
+{% for trabajo in trabajos %}
+  <article>
+    <p class="meta">{% if trabajo.numero %}{{ trabajo.numero | escape }} · {% endif %}Informe técnico · {{ trabajo.date | date: '%d/%m/%Y' }}</p>
+    <h3><a href="{{ trabajo.url | relative_url }}">{{ trabajo.title | escape }}</a></h3>
+    <p class="report-authors">{{ trabajo.autores | join: ', ' | escape }}</p>
+    {% if trabajo.modalidad %}<p class="meta">{{ trabajo.modalidad | escape }}</p>{% endif %}
+    {% if trabajo.resumen %}<p>{{ trabajo.resumen | escape }}</p>{% endif %}
+    <div class="report-links"><a href="{{ trabajo.url | relative_url }}">Ver informe y cita</a>{% if trabajo.pdf and trabajo.pdf != '' %}<a href="{{ trabajo.pdf | relative_url }}">Descargar PDF</a>{% endif %}{% if trabajo.doi and trabajo.doi != '' %}<a href="https://doi.org/{{ trabajo.doi | escape }}">DOI: {{ trabajo.doi | escape }}</a>{% endif %}</div>
+  </article>
+{% endfor %}
+</div>
+{% else %}
+<div class="notice"><h2>Edición en preparación</h2><p>Se están recibiendo los trabajos definitivos. Los informes se incorporarán al índice a medida que concluya su preparación editorial.</p></div>
+{% endif %}

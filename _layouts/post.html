@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<article class="article wrap">
+  <a class="eyebrow" href="{{ '/novedades/' | relative_url }}">Novedades</a>
+  <h1>{{ page.title | escape }}</h1>
+  <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%d/%m/%Y' }}</time>{% if page.author %} · {{ page.author | escape }}{% endif %}</p>
+  {% if page.description %}<p class="standfirst">{{ page.description | escape }}</p>{% endif %}
+  <div class="prose">{{ content }}</div>
+</article>
