@@ -6,8 +6,8 @@ publication_title: Estudios de Física Computacional
 publication_subtitle: Trabajos en modelización y métodos numéricos aplicados a la física.
 lang: es-AR
 timezone: America/Argentina/Salta
-url: https://javoxa.github.io
-baseurl: /fiesta.github.io
+url: https://fisicaestadistica.com.ar
+baseurl: ""
 permalink: /novedades/:year/:month/:day/:title/
 markdown: kramdown
 kramdown:

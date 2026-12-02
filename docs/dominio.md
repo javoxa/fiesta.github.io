@@ -1,13 +1,26 @@
 # Conectar el dominio con GitHub Pages
 
-Dominio confirmado por el titular: **fisicaestadistica.com.ar**. El blog está publicado en **https://javoxa.github.io/fiesta.github.io/**. Falta configurar el DNS y asociar el dominio propio.
+Dominio confirmado por el titular: **fisicaestadistica.com.ar**. El blog se publicó inicialmente en **https://javoxa.github.io/fiesta.github.io/**. La configuración definitiva usa **https://fisicaestadistica.com.ar/** y requiere completar la delegación en NIC Argentina.
 
 ## Estado al preparar la publicación
 
 - El repositorio remoto es `https://github.com/javoxa/fiesta.github.io`.
 - El 2 de diciembre de 2026 se subió el blog y se activó GitHub Pages desde `main`, carpeta `/`. El primer despliegue finalizó correctamente y la portada respondió HTTP 200.
 - La consulta DNS pública del 2 de diciembre devolvió NXDOMAIN para `fisicaestadistica.com.ar`; el titular confirmó que el dominio está registrado en NIC Argentina y aún no tiene proveedor DNS configurado.
-- El titular dispone de una cuenta de Cloudflare vinculada con GitHub. La configuración de la zona está pendiente de ingreso al panel.
+- Se creó la zona en Cloudflare, plan Free. Se importaron y verificaron cuatro registros A y un CNAME, todos en modo DNS only.
+- Cloudflare asignó **brady.ns.cloudflare.com** y **lola.ns.cloudflare.com**. Esos son los servidores de nombres que deben cargarse en NIC Argentina.
+- `_config.yml` y `CNAME` están preparados para el dominio definitivo. La emisión del certificado HTTPS de GitHub depende de que la delegación y los registros DNS sean visibles públicamente.
+
+## Paso pendiente en NIC Argentina
+
+Ingresar con la cuenta titular, abrir el dominio `fisicaestadistica.com.ar` y elegir **Delegar**. Cargar como servidores de nombres:
+
+```text
+brady.ns.cloudflare.com
+lola.ns.cloudflare.com
+```
+
+Guardar la delegación. Se usan los nombres asignados por Cloudflare; no se elige autodelegación ni se cargan las IP de GitHub como servidores DNS. Si el trámite muestra servidores anteriores, revisarlos y reemplazarlos por los asignados a esta zona.
 
 ## Secuencia
 
