@@ -1,0 +1,10 @@
+; Zona para importar en el proveedor DNS.
+; Los servidores NS se asignan al agregar el dominio en Cloudflare.
+; Este archivo se importa en Cloudflare, no en NIC Argentina.
+$ORIGIN fisicaestadistica.com.ar.
+$TTL 3600
+@ IN A 185.199.108.153
+@ IN A 185.199.109.153
+@ IN A 185.199.110.153
+@ IN A 185.199.111.153
+www IN CNAME javoxa.github.io.

@@ -1,12 +1,13 @@
 # Conectar el dominio con GitHub Pages
 
-Dominio confirmado por el titular el 1 de diciembre de 2026: **fisicaestadistica.com.ar**. Su configuración pública sigue pendiente de acceso a GitHub y al proveedor DNS.
+Dominio confirmado por el titular: **fisicaestadistica.com.ar**. El blog está publicado en **https://javoxa.github.io/fiesta.github.io/**. Falta configurar el DNS y asociar el dominio propio.
 
 ## Estado al preparar la publicación
 
 - El repositorio remoto es `https://github.com/javoxa/fiesta.github.io`.
-- La prueba de subida del 1 de diciembre de 2026 no pudo autenticarse. Hace falta conectar GitHub o habilitar una sesión de escritura en el repositorio.
-- Las consultas DNS públicas iniciales no devolvieron registros NS ni A para `fisicaestadistica.com.ar`, ni NS para `fisicaestadisitica.com.ar`. Esto no permite determinar por sí solo el estado registral; hay que revisar la cuenta de NIC Argentina.
+- El 2 de diciembre de 2026 se subió el blog y se activó GitHub Pages desde `main`, carpeta `/`. El primer despliegue finalizó correctamente y la portada respondió HTTP 200.
+- La consulta DNS pública del 2 de diciembre devolvió NXDOMAIN para `fisicaestadistica.com.ar`; el titular confirmó que el dominio está registrado en NIC Argentina y aún no tiene proveedor DNS configurado.
+- El titular dispone de una cuenta de Cloudflare vinculada con GitHub. La configuración de la zona está pendiente de ingreso al panel.
 
 ## Secuencia
 
@@ -19,6 +20,8 @@ Dominio confirmado por el titular el 1 de diciembre de 2026: **fisicaestadistica
 7. Comprobar DNS, HTTPS y páginas internas. Activar Enforce HTTPS cuando GitHub lo habilite.
 
 ## Registros de GitHub Pages
+
+Archivo preparado para importar en Cloudflare: [fisicaestadistica.com.ar.zone](fisicaestadistica.com.ar.zone). Usar **DNS only**, sin proxy, para la configuración inicial de estos registros. Los nombres de servidores que se cargan en NIC Argentina serán los asignados por Cloudflare a esta zona.
 
 Valores consultados en la documentación oficial el 1 de diciembre de 2026:
 
