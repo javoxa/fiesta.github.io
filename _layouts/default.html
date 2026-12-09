@@ -32,6 +32,7 @@
       <a href="{{ '/investigacion/' | relative_url }}" {% if page.section == 'investigacion' %}aria-current="page"{% endif %}>Investigación</a>
       <a href="{{ '/extension/' | relative_url }}" {% if page.section == 'extension' %}aria-current="page"{% endif %}>Extensión</a>
       <a href="{{ '/estudios-de-fisica-computacional/' | relative_url }}" {% if page.section == 'estudios-de-fisica-computacional' or page.layout == 'trabajo' %}aria-current="page"{% endif %}>{{ site.publication_title | escape }}</a>
+      <a href="{{ '/software/' | relative_url }}" {% if page.section == 'software' %}aria-current="page"{% endif %}>{{ site.software_nav_title | escape }}</a>
       <a href="{{ '/grupo/' | relative_url }}" {% if page.section == 'grupo' %}aria-current="page"{% endif %}>El grupo</a>
     </nav>
   </header>

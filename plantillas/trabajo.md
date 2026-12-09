@@ -3,6 +3,7 @@ title: "Título definitivo del informe"
 ciclo: 2026
 date: 2026-12-01
 numero: ""
+modalidad: Trabajo final de estudiantes
 autores:
   - "Nombre Apellido"
 resumen: "Resumen aprobado del informe."

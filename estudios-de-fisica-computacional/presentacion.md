@@ -28,3 +28,5 @@ Las condiciones de uso son las que indiquen los titulares en cada informe o regi
 Cada ficha incluye una cita bibliográfica y un enlace al PDF. Cuando el informe cuente con un registro publicado en Zenodo, se incorporará su DOI. El volumen anual puede contar además con un registro independiente.
 
 [Consultar las ediciones]({{ '/estudios-de-fisica-computacional/' | relative_url }}).
+
+[Guía para autores]({{ '/estudios-de-fisica-computacional/guia-para-autores/' | relative_url }}).

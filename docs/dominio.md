@@ -1,3 +1,5 @@
+> **Estado verificado el 8 de diciembre de 2026:** delegación activa en Cloudflare; certificado de GitHub Pages aprobado para `fisicaestadistica.com.ar` y `www.fisicaestadistica.com.ar`; HTTPS obligatorio activado. La dirección principal responde HTTP 200 con validación TLS correcta y las direcciones HTTP y www redirigen a HTTPS. Se reinició la emisión quitando y restaurando el mismo dominio en Pages, según la guía de GitHub. Las referencias a delegación o certificado pendientes que siguen describen la preparación inicial. Los borradores locales de la revista y la animación no se publicaron con esta corrección.
+
 # Conectar el dominio con GitHub Pages
 
 Dominio confirmado por el titular: **fisicaestadistica.com.ar**. El blog se publicó inicialmente en **https://javoxa.github.io/fiesta.github.io/**. La configuración definitiva usa **https://fisicaestadistica.com.ar/** y requiere completar la delegación en NIC Argentina.
