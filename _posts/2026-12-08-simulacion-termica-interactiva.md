@@ -19,7 +19,7 @@ La resolución de la imagen y la grilla que resuelve el problema físico se elig
 
 ## Código y documentación
 
-La nueva página reúne el acceso al repositorio, las instrucciones de instalación para Linux y macOS y la documentación de las versiones disponibles. Las versiones públicas se distribuyen como beta; sus documentos describen el alcance y los casos verificados.
+La nueva página reúne el acceso al repositorio, las instrucciones de instalación para Linux y macOS y un informe de avance provisional en español e inglés, pendiente de revisión por su autor. Las versiones públicas se distribuyen como beta; sus documentos describen el alcance y los casos verificados.
 
 Los avances de convección natural y transferencia entre sólidos y fluidos se incorporarán al registro del proyecto a medida que se documenten sus nuevas versiones.
 
