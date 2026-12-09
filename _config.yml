@@ -1,5 +1,5 @@
 title: El blog del Grupo de Física Estadística Aplicada
-description: Investigación, extensión y Estudios de Física Computacional. Departamento de Física, Facultad de Ciencias Exactas, Universidad Nacional de Salta.
+description: Investigación, software científico y Estudios de Física Computacional. Departamento de Física, Facultad de Ciencias Exactas, Universidad Nacional de Salta.
 group_name: Grupo de Física Estadística Aplicada
 institution: Departamento de Física · Facultad de Ciencias Exactas · Universidad Nacional de Salta
 software_title: YoguiCuentas
@@ -33,4 +33,4 @@ defaults:
       type: trabajos
     values:
       layout: trabajo
-exclude: [README.md, Gemfile, Gemfile.lock, vendor, plantillas, docs, scripts]
+exclude: [extension.md, README.md, Gemfile, Gemfile.lock, vendor, plantillas, docs, scripts]

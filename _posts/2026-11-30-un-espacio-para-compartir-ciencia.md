@@ -1,11 +1,11 @@
 ---
 title: Un espacio para compartir la ciencia que hacemos
-description: Investigación, extensión y Estudios de Física Computacional en el blog del Grupo de Física Estadística Aplicada.
+description: Investigación, software científico y Estudios de Física Computacional en el blog del Grupo de Física Estadística Aplicada.
 category: Editorial
 ---
 Este es el blog del **Grupo de Física Estadística Aplicada**, del Departamento de Física de la Facultad de Ciencias Exactas de la Universidad Nacional de Salta.
 
-Aquí se compartirán novedades de los proyectos de **investigación** y **extensión** del grupo: las preguntas que los motivan, los métodos de trabajo y los avances que van tomando forma.
+Aquí se compartirán novedades de los proyectos de **investigación** y desarrollo de **software científico** del grupo: las preguntas que los motivan, los métodos de trabajo y los avances que van tomando forma.
 
 ## Estudios de Física Computacional
 

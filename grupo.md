@@ -7,7 +7,7 @@ description: Grupo de Física Estadística Aplicada. Departamento de Física, Fa
 ---
 El **Grupo de Física Estadística Aplicada** pertenece al Departamento de Física de la Facultad de Ciencias Exactas de la Universidad Nacional de Salta. Actualmente está integrado por un único miembro.
 
-Este blog reúne novedades de sus proyectos de **investigación** y **extensión**, y aloja **Estudios de Física Computacional**, la colección de trabajos finales de Laboratorio II.
+Este blog reúne novedades de sus proyectos de **investigación** y desarrollo de **software científico**, y aloja **Estudios de Física Computacional**, la colección de trabajos finales de Laboratorio II.
 
 ## Estudios de Física Computacional
 
