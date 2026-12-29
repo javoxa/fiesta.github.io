@@ -1,5 +1,5 @@
 ---
-title: El grupo
+title: El Grupo
 permalink: /grupo/
 section: grupo
 layout: page
@@ -15,4 +15,4 @@ Este blog reúne novedades de sus proyectos de **investigación** y desarrollo d
 
 Laboratorio II tiene como eje los métodos numéricos aplicados a problemas físicos. Sus trabajos finales integran modelización, implementación computacional, verificación e interpretación de resultados. Algunos incorporan experimentos para contrastar los modelos y sus soluciones numéricas.
 
-La colección reúne los informes con la autoría de sus estudiantes y enlaces a los materiales que respaldan sus resultados. Los registros de Zenodo se enlazarán cuando estén publicados.
+La colección reúne los informes con la autoría de sus estudiantes y enlaces a los materiales que respaldan sus resultados. Los informes y el volumen completo están publicados en Zenodo, con sus DOI y acceso público.

@@ -93,3 +93,7 @@ footer { font: .8125rem/1.7 Arial, sans-serif; border-top: 1px solid #9cb2b1; pa
 .teacher-columns p { margin-top: 0; }
 .teacher-next { margin-top: 18px; padding: 4px 18px 10px; background: #f0f5f4; break-inside: avoid; }
 @media (max-width: 720px) { .teacher-columns { columns: 1; } }
+
+.citation { margin: 24px 0; padding: 16px 20px; background: #f1f6f5; border-left: 3px solid #34837f; font: .9375rem/1.65 Arial, sans-serif; overflow-wrap: anywhere; }
+.citation h2, .citation h3 { font: 700 1rem/1.4 Arial, sans-serif; margin: 0 0 8px; }
+.citation p { margin: 0; }

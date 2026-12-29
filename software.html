@@ -7,7 +7,7 @@ description: Un entorno de simulación térmica para construir problemas, explor
 ---
 <section class="wrap software-hero">
   <div><p class="eyebrow">TermoLab · Física y enseñanza</p><h1>{{ site.software_title | escape }}</h1><p class="software-subtitle">Simulación térmica interactiva</p><p class="standfirst">Diseñá un problema térmico y observá su evolución.</p><p>Un entorno para explorar cómo se transfiere el calor: dibujar geometrías, combinar materiales, incorporar fuentes y cambiar las condiciones de contorno. Los mapas de temperatura y las flechas de flujo permiten interpretar la respuesta física mientras avanza el cálculo.</p><div class="report-links"><a class="button" href="#instalacion">Instalación y código</a><a href="#documentacion">Leer el informe de avance</a></div><p class="meta">Desarrollado por Javier Armando Gutierrez · Universidad Nacional de Salta</p></div>
-  <figure class="software-image"><img src="{{ '/assets/simulacion-termica.png' | relative_url }}" width="640" height="480" alt="Exportación del simulador: campo de temperatura y flechas de flujo térmico en un dominio con forma de L"><figcaption>Temperatura y flujo térmico en un dominio en L. Exportación del simulador.</figcaption></figure>
+  <figure class="software-image"><img id="termolab-animation" src="{{ '/assets/simulacion-termica-isotermas.png' | relative_url }}" data-animation="{{ '/assets/simulacion-termica-isotermas.webp' | relative_url }}" width="640" height="480" alt="Evolución de la temperatura en el mismo dominio en L, con isotermas cada 10 grados Celsius y flechas de flujo térmico"><figcaption>Temperatura, isotermas y flujo térmico en el dominio en L. Evolución de 0 a 1800 s, calculada con el escenario del simulador; reproducción acelerada.</figcaption><button class="image-animation-toggle" id="termolab-animation-toggle" type="button" aria-controls="termolab-animation" hidden>Reproducir animación</button></figure>
 </section>
 <section class="software-band"><div class="wrap"><p class="eyebrow">Un diseño pensado para equipos con recursos limitados</p><h2>Pocos nodos.<br>Una visualización continua.</h2><p>YoguiCuentas separa la resolución del cálculo y la resolución de la imagen. En la edición Linux, OpenGL interpola el campo de temperaturas para producir mapas y superficies continuas a partir de los nodos calculados. Así, una grilla moderada puede alimentar una imagen de alta resolución con un costo de simulación reducido.</p></div></section>
 <section class="wrap section"><div class="section-heading"><div><p class="eyebrow">Del modelo a la visualización</p><h2>Qué permite explorar</h2></div></div><div class="software-features"><article><h3>Construir el problema</h3><p>Editar geometrías y regiones, asignar propiedades térmicas y fuentes, e imponer temperatura, flujo, aislamiento o intercambio convectivo en el contorno.</p></article><article><h3>Seguir la evolución</h3><p>Observar mapas y superficies de temperatura, isotermas y flujo de calor. Pausar, comparar estados y exportar campos y resultados para continuar el análisis.</p></article><article><h3>Examinar el cálculo</h3><p>Estudiar evolución temporal y régimen estacionario, comparar métodos y revisar balances, residuos y efectos del refinamiento de la grilla.</p></article></div>
@@ -17,3 +17,22 @@ description: Un entorno de simulación térmica para construir problemas, explor
 <section class="wrap section" id="documentacion"><div class="journal-principles"><div><p class="eyebrow">Documentación del proyecto</p><h2>Informe de avance</h2><div class="report-links"><a href="https://github.com/javoxa/YoguiCuentas/blob/main/output/pdf/yoguicuentas_paper_20261030.pdf">Informe de avance · Español</a><a href="https://github.com/javoxa/YoguiCuentas/blob/main/output/pdf/yoguicuentas_paper_en.pdf">Progress report · English</a></div></div><div><p class="eyebrow">Continuidad del proyecto</p><h2>En desarrollo</h2><h3>Aleta con convección natural</h3><p>El ejemplo de la aleta ya funciona en la versión de desarrollo para <strong>macOS</strong>. Acopla la conducción de calor en una base y una aleta de aluminio con la convección natural del fluido que las rodea, para observar el intercambio térmico entre sólido y fluido.</p><p>La simulación parte de un fluido en reposo y permite seguir la evolución de la temperatura y la circulación que produce la flotación.</p><p class="meta">El desarrollo continúa con la ampliación de la edición Linux a partir de las funcionalidades de Metal. La versión para Windows queda prevista para una etapa posterior, sin prioridad inmediata.</p></div></div>
 <figure class="software-development"><a href="{{ '/assets/aleta-ventana-macos.jpg' | relative_url }}"><img src="{{ '/assets/aleta-ventana-macos.jpg' | relative_url }}" width="2560" height="1520" loading="lazy" alt="Ventana de YoguiCuentas Metal en macOS con el ejemplo de una aleta, controles de simulación, escala de temperatura y datos de la corrida"></a><figcaption><strong>Aleta con convección natural · versión de desarrollo para macOS.</strong> Captura de YoguiCuentas Metal 0.14.0: temperatura, isotermas, flujo de calor y circulación del fluido. La corrida mostrada utiliza <strong>33 × 25 nodos</strong> y se encuentra en <strong>t = 6 s</strong>.<br><a href="{{ '/assets/aleta-ventana-macos.jpg' | relative_url }}">Ver la ventana en tamaño completo</a> · <a href="{{ '/assets/aleta-conveccion-macos.png' | relative_url }}">Ver el campo exportado (3200 × 2000 píxeles)</a></figcaption></figure>
 </section>
+
+<script>
+(() => {
+  const image = document.getElementById('termolab-animation');
+  const button = document.getElementById('termolab-animation-toggle');
+  const poster = image.src;
+  const preference = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let playing = false;
+  function setPlaying(value) {
+    playing = value;
+    image.src = playing ? image.dataset.animation : poster;
+    button.textContent = playing ? 'Pausar animación' : 'Reproducir animación';
+  }
+  button.hidden = false;
+  button.addEventListener('click', () => setPlaying(!playing));
+  preference.addEventListener('change', event => setPlaying(!event.matches));
+  setPlaying(!preference.matches);
+})();
+</script>
